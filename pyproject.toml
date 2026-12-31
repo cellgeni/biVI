@@ -1,0 +1,49 @@
+[project]
+name = "bivi"
+version = "0.1.1"
+description = "Variational autoencoder for analyzing nascent and mature single cell RNA sequencing data using biophysical models."
+readme = "README.md"
+license = "BSD-2-Clause"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Maria Carilli" },
+    { name = "Gennady Gorin" },
+    { name = "Yongin Choi" },
+    { name = "Tara Chari" },
+    { name = "Lior Pachter" },
+]
+maintainers = [{ name = "Cellular Genetics Informatics (cellgeni), Wellcome Sanger Institute" }]
+keywords = ["single-cell", "RNA velocity", "splicing", "variational autoencoder", "scvi-tools"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+requires-python = ">=3.10"
+dependencies = [
+    # biVI imports scvi-tools' private modules (scvi.model._utils, scvi.module._vae): known to work from 1.2.2, the
+    # paper's pin, to the 1.5 series.
+    "scvi-tools>=1.2.2,<1.6",
+    "torch",
+    "anndata",
+    "numpy",
+    "scipy",
+    "pandas",
+    "importlib_resources",
+]
+
+[project.urls]
+Homepage = "https://github.com/cellgeni/biVI"
+Issues = "https://github.com/cellgeni/biVI/issues"
+Paper = "https://doi.org/10.1038/s41592-024-02365-9"
+Original = "https://github.com/pachterlab/CGCCP_2023"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+# The paper's import name, BIVI, at the repository's root: the model code imports itself as BIVI.
+module-name = "BIVI"
+module-root = ""
