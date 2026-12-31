@@ -50,7 +50,7 @@ build-backend = "uv_build"
 # The paper's import name, BIVI, at the repository's root: the model code imports itself as BIVI.
 module-name = "BIVI"
 module-root = ""
-source-include = ["tests/**", "CITATION.cff"]
+source-include = ["tests/**", "CITATION.cff", "CHANGELOG.md"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
