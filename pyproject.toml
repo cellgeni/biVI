@@ -39,6 +39,9 @@ Issues = "https://github.com/cellgeni/biVI/issues"
 Paper = "https://doi.org/10.1038/s41592-024-02365-9"
 Original = "https://github.com/pachterlab/CGCCP_2023"
 
+[dependency-groups]
+dev = ["pytest>=8"]
+
 [build-system]
 requires = ["uv_build>=0.13.5,<0.14"]
 build-backend = "uv_build"
@@ -47,3 +50,7 @@ build-backend = "uv_build"
 # The paper's import name, BIVI, at the repository's root: the model code imports itself as BIVI.
 module-name = "BIVI"
 module-root = ""
+source-include = ["tests/**", "CITATION.cff"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
