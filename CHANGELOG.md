@@ -3,7 +3,7 @@
 Versions follow semantic versioning, at 0.x for now: a breaking change bumps the minor version, anything else the
 patch.
 
-## 0.1.1 (unreleased)
+## 0.1.1 (2026-12-31)
 
 The first release as a package of its own: biVI's `BIVI/` folder from pachterlab/CGCCP_2023 at commit 8e4b6c9 (its
 `setup.py` said 0.1.0), with its model code unchanged.
