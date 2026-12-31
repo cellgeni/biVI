@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use biVI, please cite the paper below."
+title: "biVI"
+abstract: "Variational autoencoder for analyzing nascent and mature single cell RNA sequencing data using biophysical models."
+version: 0.1.1
+license: BSD-2-Clause
+repository-code: "https://github.com/cellgeni/biVI"
+authors:
+  - family-names: Carilli
+    given-names: Maria
+  - family-names: Gorin
+    given-names: Gennady
+  - family-names: Choi
+    given-names: Yongin
+  - family-names: Chari
+    given-names: Tara
+  - family-names: Pachter
+    given-names: Lior
+preferred-citation:
+  type: article
+  title: "Biophysical modeling with variational autoencoders for bimodal, single-cell RNA sequencing data"
+  authors:
+    - family-names: Carilli
+      given-names: Maria
+    - family-names: Gorin
+      given-names: Gennady
+    - family-names: Choi
+      given-names: Yongin
+    - family-names: Chari
+      given-names: Tara
+    - family-names: Pachter
+      given-names: Lior
+  journal: "Nature Methods"
+  volume: 21
+  issue: 8
+  start: 1466
+  end: 1469
+  year: 2024
+  doi: "10.1038/s41592-024-02365-9"
