@@ -72,7 +72,7 @@ learning rate of 1e-3, the paper for 400 epochs at 1e-5.
   The conditional moments divide by `mu1**2`, so their derivative has a 1/mu1³ term. One infinite gradient makes
   every weight NaN at the next step. Skipping the optimiser step whenever a gradient is not finite (for example, a
   Lightning callback passed to `model.train(callbacks=...)`) trains the model to the end. The likelihood is left as
-  published.
+  published until a fix is chosen: [#1](https://github.com/cellgeni/biVI/issues/1).
 - **The nnNB network loads onto the GPU at import whenever PyTorch sees one.** To train on the CPU on a machine with
   a GPU, hide it before PyTorch starts (`CUDA_VISIBLE_DEVICES=""`).
   - With several GPUs, the model and the network can end up on different devices
